@@ -1,4 +1,3 @@
-# Technology Stacks
 ## Package Management
 ### PNPM
 Chosen for faster installation speeds and disk space efficiency compared to NPM and Yarn. Particularly beneficial for rapid development in new projects.
