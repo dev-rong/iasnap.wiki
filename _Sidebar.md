@@ -3,4 +3,4 @@
 * [Architecture](https://github.com/dev-rong/iasnap/wiki/architecture)
 * [Technology Stack](https://github.com/dev-rong/iasnap/wiki/Technology-Stacks)
 * [Implementation Details](https://github.com/dev-rong/iasnap/wiki/Implementation-Details)
-* [Challenges & Solutions](https://github.com/dev-rong/iasnap/wiki/challenges)
+* [Challenges & Solutions](https://github.com/dev-rong/iasnap/wiki/Challenges-&-Solutions)
