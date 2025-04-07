@@ -1,6 +1,6 @@
 * [Home](https://github.com/dev-rong/iasnap/wiki)
-* [Requirements](https://github.com/dev-rong/iasnap/wiki/requirements)
-* [Architecture](https://github.com/dev-rong/iasnap/wiki/architecture)
+* [Requirements](https://github.com/dev-rong/iasnap/wiki/Requirements)
+* [Architecture](https://github.com/dev-rong/iasnap/wiki/Architecture)
 * [Technology Stack](https://github.com/dev-rong/iasnap/wiki/Technology-Stacks)
 * [Implementation Details](https://github.com/dev-rong/iasnap/wiki/Implementation-Details)
 * [Challenges & Solutions](https://github.com/dev-rong/iasnap/wiki/Challenges-&-Solutions)
